@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Manzilix - Har kadam, Manzil ki taraf. Your comprehensive platform for AI Career DNA Assessment, Admission Tracking, 1:1 Safe Space, and Parent Portal." />
+    <title>Manzilix - Every step, towards the destination</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header class="glass-header">
+        <div class="header-container">
+          <h1 class="logo-text">Manzilix</h1>
+          <p class="tagline">Har kadam, Manzil ki taraf <span>(Every step, towards the destination)</span></p>
+        </div>
+        <nav class="nav-tabs" aria-label="Main Navigation">
+          <button class="tab-btn active" data-target="tab-career-dna">AI Career DNA Assessment</button>
+          <button class="tab-btn" data-target="tab-admission-tracker">Admission Tracker & Predictor</button>
+          <button class="tab-btn" data-target="tab-safe-space">1:1 Safe Space</button>
+          <button class="tab-btn" data-target="tab-parent-portal">Parent Portal Dashboard</button>
+        </nav>
+      </header>
+
+      <main class="main-content">
+        <section id="tab-career-dna" class="tab-pane active fade-in">
+          <div class="wizard-container card highlighted-card">
+            <!-- Header for Wizard -->
+            <div class="wizard-header">
+              <h2>AI Career DNA Assessment</h2>
+              <div class="wizard-progress">
+                <div class="progress-bar" id="wizard-progress-bar"></div>
+              </div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="wizard-step active-step" id="step-1">
+              <h3>Step 1: Academic Status</h3>
+              <p>Select your current educational stage to calibrate the AI model.</p>
+              <div class="radio-cards-container">
+                <div class="radio-card" data-value="10th">
+                  <h4>10th Standard</h4>
+                  <p>Exploring foundational streams</p>
+                </div>
+                <div class="radio-card" data-value="12th">
+                  <h4>12th Standard</h4>
+                  <p>Preparing for college admissions</p>
+                </div>
+                <div class="radio-card" data-value="college">
+                  <h4>College Student</h4>
+                  <p>Focusing on career placements</p>
+                </div>
+              </div>
+              <div class="wizard-actions">
+                <button class="btn-gradient next-btn" disabled id="btn-next-1">Next Step</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wizard-step" id="step-2">
+              <h3>Step 2: Interest Tag Cloud</h3>
+              <p>Select multiple areas of interest to build your DNA profile.</p>
+              <div class="tag-cloud">
+                <button class="interest-tag">Python</button>
+                <button class="interest-tag">Graphic Design</button>
+                <button class="interest-tag">Web Development</button>
+                <button class="interest-tag">Public Speaking</button>
+                <button class="interest-tag">Data Analytics</button>
+                <button class="interest-tag">UI/UX Design</button>
+                <button class="interest-tag">Marketing</button>
+                <button class="interest-tag">Robotics</button>
+              </div>
+              <div class="wizard-actions">
+                <button class="btn-outline prev-btn" data-target="1">Back</button>
+                <button class="btn-gradient next-btn" id="btn-analyze">Analyze Profile</button>
+              </div>
+            </div>
+
+            <!-- Step 3 (Simulation) -->
+            <div class="wizard-step" id="step-3">
+              <div class="simulation-container">
+                <div class="glow-spinner"></div>
+                <h3 class="typewriter-text" id="typewriter-target"></h3>
+              </div>
+            </div>
+
+            <!-- Step 4 (Results) -->
+            <div class="wizard-step" id="step-4">
+              <div class="results-header">
+                <h3>Your Personalised Career DNA Report</h3>
+                <span class="badge">Match: 98% Software Engineer</span>
+              </div>
+              
+              <div class="results-content">
+                <div class="milestone-roadmap">
+                  <h4>Milestone Roadmap</h4>
+                  <div class="roadmap-item">
+                    <input type="checkbox" id="m1" />
+                    <label for="m1">Master Core Web Technologies (HTML/CSS/JS)</label>
+                  </div>
+                  <div class="roadmap-item">
+                    <input type="checkbox" id="m2" />
+                    <label for="m2">Build 3 Full-Stack Projects</label>
+                  </div>
+                  <div class="roadmap-item">
+                    <input type="checkbox" id="m3" />
+                    <label for="m3">Contribute to Open Source</label>
+                  </div>
+                </div>
+
+                <div class="linkedin-connections">
+                  <h4>Who to Connect With on LinkedIn</h4>
+                  <div class="connections-grid">
+                    <div class="profile-card">
+                      <div class="profile-avatar bg-gradient-1">SA</div>
+                      <div class="profile-info">
+                        <h5>Sarah Ahmed</h5>
+                        <p>Senior SDE at Google</p>
+                      </div>
+                      <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                    <div class="profile-card">
+                      <div class="profile-avatar bg-gradient-2">RJ</div>
+                      <div class="profile-info">
+                        <h5>Rahul Jain</h5>
+                        <p>Tech Lead at Microsoft</p>
+                      </div>
+                      <a href="#" class="view-profile-btn">View Profile</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="wizard-actions">
+                <button class="btn-outline prev-btn" id="btn-retake">Retake Assessment</button>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="tab-admission-tracker" class="tab-pane fade-in">
+          <div class="card highlighted-card">
+            <div class="tracker-layout">
+              
+              <!-- Left Column: Tracker -->
+              <div class="tracker-column">
+                <h3>Exam Selection Matrix</h3>
+                <div class="exam-badges">
+                  <button class="exam-badge active" data-exam="jee">JEE Main</button>
+                  <button class="exam-badge" data-exam="vit">VITEEE</button>
+                  <button class="exam-badge" data-exam="bitsat">BITSAT</button>
+                  <button class="exam-badge" data-exam="boards">State Boards</button>
+                  <button class="exam-badge" data-exam="cuet">CUET</button>
+                </div>
+                
+                <div class="timeline-container mt-4">
+                  <div class="timeline-track"></div>
+                  
+                  <div class="timeline-node completed">
+                    <div class="node-marker"></div>
+                    <div class="node-content">
+                      <h5 id="node-1-title">Registration Deadline</h5>
+                      <p id="node-1-date">Passed: March 2, 2024</p>
+                    </div>
+                  </div>
+                  
+                  <div class="timeline-node active">
+                    <div class="node-marker"></div>
+                    <div class="node-content">
+                      <h5 id="node-2-title">Admit Card Release</h5>
+                      <p id="node-2-date">Expected: March 31, 2024</p>
+                    </div>
+                  </div>
+                  
+                  <div class="timeline-node">
+                    <div class="node-marker"></div>
+                    <div class="node-content">
+                      <h5 id="node-3-title">Exam Date</h5>
+                      <p id="node-3-date">April 4 - 15, 2024</p>
+                    </div>
+                  </div>
+                  
+                  <div class="timeline-node">
+                    <div class="node-marker"></div>
+                    <div class="node-content">
+                      <h5 id="node-4-title">Results Countdown</h5>
+                      <p id="node-4-date">Late April, 2024</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Predictor -->
+              <div class="predictor-column">
+                <h3>Mock Score Predictor</h3>
+                <div class="slider-container">
+                  <div class="slider-header">
+                    <label for="mock-score">Expected Percentile</label>
+                    <span class="score-display" id="score-val">90.0%</span>
+                  </div>
+                  <input type="range" id="mock-score" min="50" max="100" step="0.1" value="90.0" class="custom-slider">
+                  <div class="probability-display">
+                    <span>Admission Probability: </span>
+                    <strong class="prob-score" id="prob-val">65%</strong>
+                  </div>
+                </div>
+
+                <div class="probability-matrix">
+                  <div class="matrix-tabs">
+                    <button class="matrix-tab safe active" data-tab="safe">Safe</button>
+                    <button class="matrix-tab target" data-tab="target">Target</button>
+                    <button class="matrix-tab reach" data-tab="reach">Reach</button>
+                  </div>
+                  <div class="matrix-content">
+                    <table class="matrix-table">
+                      <tbody id="matrix-table-body">
+                        <!-- Dynamic rows based on tab -->
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section id="tab-safe-space" class="tab-pane fade-in">
+          <div class="card highlighted-card">
+            <div class="tracker-layout">
+              <div class="tracker-column">
+                <h3>1:1 Safe Space Booking</h3>
+                <p>Select a date and time to book an anonymous session with verified NGO-certified counselors.</p>
+                <div class="calendar-grid mt-4">
+                  <div class="cal-header">
+                    <button class="btn-outline" style="padding:0.2rem 0.6rem">&lt;</button>
+                    <strong>June 2026</strong>
+                    <button class="btn-outline" style="padding:0.2rem 0.6rem">&gt;</button>
+                  </div>
+                  <div class="cal-days mt-4">
+                    <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                    <span></span><span>1</span><span>2</span><span class="active">3</span><span>4</span><span>5</span><span>6</span>
+                    <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+                  </div>
+                </div>
+                <div class="time-slots mt-4">
+                  <button class="slot">10:00 AM</button>
+                  <button class="slot active">02:30 PM</button>
+                  <button class="slot">05:00 PM</button>
+                </div>
+              </div>
+              <div class="predictor-column">
+                <h3>Current Mood Log</h3>
+                <p>How are you feeling right now? Your counselor will see this.</p>
+                <div class="mood-widget mt-4">
+                  <button class="mood-btn">😎<br><small>Great</small></button>
+                  <button class="mood-btn">😐<br><small>Okay</small></button>
+                  <button class="mood-btn active">😔<br><small>Stressed</small></button>
+                  <button class="mood-btn">😭<br><small>Overwhelmed</small></button>
+                </div>
+                <button class="btn-gradient action-btn mt-4" style="width:100%; margin-top:2rem;">Confirm Booking</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="tab-parent-portal" class="tab-pane fade-in">
+          <div class="card highlighted-card">
+            <div class="tracker-layout">
+              <div class="tracker-column">
+                <h3>Tuition ROI Calculator</h3>
+                <p>Compare total 4-year tuition/hostel costs against expected median market packages.</p>
+                <div class="slider-container mt-4">
+                  <div class="slider-header">
+                    <label>Total 4-Year Cost (₹ Lakhs)</label>
+                    <span class="score-display" id="cost-val">12L</span>
+                  </div>
+                  <input type="range" id="cost-slider" min="2" max="30" step="1" value="12" class="custom-slider">
+                </div>
+                <div class="roi-results mt-4">
+                  <div class="roi-box">
+                    <span>Expected Median Package</span>
+                    <strong id="median-pkg">₹ 8.5L / yr</strong>
+                  </div>
+                  <div class="roi-box">
+                    <span>Estimated ROI (5 yrs)</span>
+                    <strong id="roi-perc" style="color:#22c55e">+150%</strong>
+                  </div>
+                </div>
+              </div>
+              <div class="predictor-column">
+                <h3>Secure Counselor Note</h3>
+                <p>Privately drop financial concerns or career anxieties directly into your child's booking record.</p>
+                <form id="parent-note-form" class="mt-4" onsubmit="event.preventDefault();">
+                  <textarea class="secure-textarea" rows="5" placeholder="E.g., We are worried about the high tuition costs for private engineering colleges..."></textarea>
+                  <button type="submit" class="btn-gradient action-btn mt-4" style="width:100%">Submit Securely</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Floating Chat Widget -->
+      <div class="floating-chat" id="floating-chat">
+        <div class="chat-header" id="chat-header">
+          <span>Safe Space Chat</span>
+          <button id="chat-toggle-btn">-</button>
+        </div>
+        <div class="chat-body" id="chat-body">
+          <div class="chat-messages" id="chat-messages">
+            <div class="msg bot">Hi there. I'm here to listen. You can share anything with me.</div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type your feelings here..." autocomplete="off">
+            <button id="chat-send">Send</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Human-First Support Modal -->
+      <div class="crisis-modal-overlay" id="crisis-modal">
+        <div class="crisis-modal-content">
+          <div class="crisis-icon">❤️</div>
+          <h2>You are not alone.</h2>
+          <p>We noticed you might be going through a really tough time right now. Your life and your well-being are more important than any exam, college, or career.</p>
+          <div class="helpline-box">
+            <h4>24/7 National Helpline</h4>
+            <a href="tel:9152987821">Call: 9152987821 (AASRA)</a>
+          </div>
+          <button class="btn-gradient action-btn" style="width:100%; margin-top:2rem;">Connect to a Human Immediately</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
